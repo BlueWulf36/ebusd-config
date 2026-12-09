@@ -1,6 +1,3 @@
 type,circuit,level,name,comment,qq,zz,pbsb,id,*name,part,type,divisor/values,unit,comment
 *r,hmux0
-r,,,Currenterror,Aktuelle Fehler,,,b503,0001,error,,UIN,,,Fehlernummer,error_1,,UIN,,,Fehlernummer,error_2,,UIN,,,Fehlernummer,error_3,,UIN,,,Fehlernummer,error_4,,UIN,,,Fehlernummer
-r,,,Status01,Temperaturstatus,,,b511,01,temp,,D1C,,°C,Vorlauftemperatur,temp_1,,D1C,,°C,Rücklauftemperatur,temp_2,,D2B,,°C,Außentemperatur,temp_3,,D1C,,°C,Warmwassertemperatur,temp_4,,D1C,,°C,Speichertemperatur,pumpstate,,UCH,0=off;1=on;2=overrun;4=hwc,,Pumpenstatus
-r,,,Status02,Betriebsart,,,b511,02,hwcmode,,UCH,0=disabled;1=on;2=off;3=auto,,Warmwassermodus,temp,,UCH,,°C,Maximaltemperatur,temp_1,,D1C,,°C,Aktuelle Temperatur,temp_2,,UCH,,°C,Maximaltemperatur,temp_3,,D1C,,°C,Aktuelle Temperatur
-r,,,Status16,Außentemperatur,,,b504,16,value,,D2C,,°C,Außentemperatur
+!load,arothermplus.inc,,,
