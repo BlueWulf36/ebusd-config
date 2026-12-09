@@ -1,6 +1,10 @@
 type,circuit,level,name,comment,qq,zz,pbsb,id,*name,part,type,divisor/values,unit,comment
 *r,v32_18
 r,,,Currenterror,Aktuelle Fehler,,,b503,0001,error,,UIN,,,Fehlernummer,error_1,,UIN,,,Fehlernummer,error_2,,UIN,,,Fehlernummer,error_3,,UIN,,,Fehlernummer,error_4,,UIN,,,Fehlernummer
-r,,,Status01,Temperaturstatus,,,b511,01,temp,,D1C,,°C,Temperatur 1,temp_1,,D1C,,°C,Temperatur 2,temp_2,,D2B,,°C,Temperatur 3,temp_3,,D1C,,°C,Temperatur 4,temp_4,,D1C,,°C,Temperatur 5,pumpstate,,UCH,0=off;1=on;2=overrun;4=hwc,,Pumpenstatus
-r,,,Status02,Betriebsart,,,b511,02,hwcmode,,UCH,0=disabled;1=on;2=off;3=auto,,Warmwassermodus,temp,,UCH,,°C,Maximaltemperatur,temp_1,,D1C,,°C,Aktuelle Temperatur,temp_2,,UCH,,°C,Maximaltemperatur,temp_3,,D1C,,°C,Aktuelle Temperatur
-r,,,Status16,Außentemperatur,,,b504,16,value,,D2C,,°C,Außentemperatur
+r,,,Status01,Temperaturstatus,,,b511,01,flowtemp,,D1C,,°C,Vorlauftemperatur,returntemp,,D1C,,°C,Rücklauftemperatur,outsidetemp,,D2B,,°C,Außentemperatur,temp_3,,D1C,,°C,Unbekannt,temp_4,,D1C,,°C,Unbekannt,pumpstate,,UCH,0=off;1=on;2=overrun;4=hwc,,Pumpenstatus
+r,,,ReturnTemperaturePrecise,Rücklauftemperatur vorläufig,,,b509,540200b608,header,s,IGN:4,,,,value,s,FLT,,°C,
+r,,,FlowTemperatureDesired,Vorlaufsolltemperatur vorläufig,,,b509,5402004a0d,header,s,IGN:4,,,,value,s,FLT,,°C,
+r,,,VolumeFlow,Volumenstrom vorläufig,,,b509,540200470a,header,s,IGN:4,,,,value,s,FLT,,l/h,
+r,,,ThermalPower,Thermische Leistung vorläufig,,,b509,5402005e0d,header,s,IGN:4,,,,value,s,FLT,,W,
+r,,,RegisterC20B,Unbekannter Zähler,,,b509,540200c20b,header,s,IGN:4,,,,value,s,ULG,,,
+r,,,Counter1801,Unbekannte Energiezähler,,,b511,1801,status,s,UCH,,,,counter1,s,ULG,,,,counter2,s,ULG,,,
