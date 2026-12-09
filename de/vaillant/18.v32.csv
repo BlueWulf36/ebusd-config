@@ -1,19 +1,31 @@
+
 type,circuit,level,name,comment,qq,zz,pbsb,id,*name,part,type,divisor/values,unit,comment
 *r,v32_18
 r,,,Currenterror,Aktuelle Fehler,,,b503,0001,error,,UIN,,,Fehlernummer,error_1,,UIN,,,Fehlernummer,error_2,,UIN,,,Fehlernummer,error_3,,UIN,,,Fehlernummer,error_4,,UIN,,,Fehlernummer
-r,,,Status01,Temperaturstatus,,,b511,01,flowtemp,,D1C,,°C,Vorlauftemperatur,returntemp,,D1C,,°C,Rücklauftemperatur,outsidetemp,,D2B,,°C,Außentemperatur,temp_3,,D1C,,°C,Unbekannt,temp_4,,D1C,,°C,Unbekannt,pumpstate,,UCH,0=off;1=on;2=overrun;4=hwc,,Pumpenstatus
-r,,,ReturnTemperaturePrecise,Rücklauftemperatur vorläufig,,,b509,540200b608,header,s,IGN:4,,,,value,s,EXP,,°C,
-r,,,FlowTemperatureDesired,Vorlaufsolltemperatur vorläufig,,,b509,5402004a0d,header,s,IGN:4,,,,value,s,EXP,,°C,
-r,,,VolumeFlow,Volumenstrom vorläufig,,,b509,540200470a,header,s,IGN:4,,,,value,s,EXP,,l/h,
-r,,,ThermalPower,Thermische Leistung vorläufig,,,b509,5402005e0d,header,s,IGN:4,,,,value,s,EXP,,W,
-r,,,RegisterC20B,Unbekannter Zähler,,,b509,540200c20b,header,s,IGN:4,,,,value,s,ULG,,,
-r,,,RegisterC30B,Unbekannter Zähler,,,b509,540200c30b,header,s,IGN:4,,,,value,s,ULG,,,
+r2,,,Status01,Temperaturstatus,,,b511,01,flowtemp,,D1C,,°C,Vorlauftemperatur,returntemp,,D1C,,°C,Rücklauftemperatur,outsidetemp,,D2B,,°C,Außentemperatur,temp_3,,D1C,,°C,Unbekannt,temp_4,,D1C,,°C,Unbekannt,pumpstate,,UCH,0=off;1=on;2=overrun;4=hwc,,Pumpenstatus
+r3,,,OperatingStatus,Betriebsstatus,,,b511,00,byte1,s,UCH,,,,byte2,s,UCH,,,,byte3,s,UCH,,,,modulation1,s,UCH,,,,byte5,s,UCH,,,,byte6,s,UCH,,,,byte7,s,UCH,,,,byte8,s,UCH,,,,modulation2,s,UCH,,,
+r1,,,ElectricalPower,Elektrische Leistung vorläufig,,,b509,5402005b0d,header,s,IGN:4,,,,value,s,EXP,,W,
+r1,,,ThermalPower,Thermische Leistung vorläufig,,,b509,5402005e0d,header,s,IGN:4,,,,value,s,EXP,,W,
+r2,,,ReturnTemperaturePrecise,Rücklauftemperatur vorläufig,,,b509,540200b608,header,s,IGN:4,,,,value,s,EXP,,°C,
+r2,,,FlowTemperatureDesired,Vorlaufsolltemperatur vorläufig,,,b509,5402004a0d,header,s,IGN:4,,,,value,s,EXP,,°C,
+r2,,,VolumeFlow,Volumenstrom vorläufig,,,b509,540200470a,header,s,IGN:4,,,,value,s,EXP,,l/h,
+r3,,,CompressorFrequency,Verdichterfrequenz vorläufig,,,b509,5402000d0a,header,s,IGN:4,,,,value,s,EXP,,,
+r9,,,CompressorOperatingHours,Verdichterbetriebsstunden,,,b509,540200c20b,header,s,IGN:4,,,,value,s,ULG,,h,
+r9,,,CompressorStarts,Verdichterstarts vorläufig,,,b509,540200c30b,header,s,IGN:4,,,,value,s,ULG,,,
+r5,,,Counter1801,Unbekannte Betriebszähler,,,b511,1801,status,s,UCH,,,,counter1,s,ULG,,,,counter2,s,ULG,,,
+r5,,,Counter1802,Unbekannte Betriebszähler,,,b511,1802,status,s,UCH,,,,counter1,s,ULG,,,,counter2,s,ULG,,,
 r,,,RegisterC40B,Unbekannter Zähler,,,b509,540200c40b,header,s,IGN:4,,,,value,s,ULG,,,
 r,,,RegisterC50B,Unbekannter Zähler,,,b509,540200c50b,header,s,IGN:4,,,,value,s,ULG,,,
 r,,,RegisterD70B,Unbekannter Zähler,,,b509,540200d70b,header,s,IGN:4,,,,value,s,ULG,,,
 r,,,RegisterE50B,Unbekannter Zähler,,,b509,540200e50b,header,s,IGN:4,,,,value,s,ULG,,,
 r,,,RegisterE60B,Unbekannter Zähler,,,b509,540200e60b,header,s,IGN:4,,,,value,s,ULG,,,
 r,,,RegisterE510,Unbekannter Wert,,,b509,540200e510,header,s,IGN:4,,,,value,s,SIN,,,
-r,,,Counter1801,Unbekannte Energiezähler,,,b511,1801,status,s,UCH,,,,counter1,s,ULG,,,,counter2,s,ULG,,,
-r,,,Counter1802,Unbekannte Energiezähler,,,b511,1802,status,s,UCH,,,,counter1,s,ULG,,,,counter2,s,ULG,,,
-r,,,OperatingStatusRaw,Betriebsstatus Rohdaten,,,b511,00,value,s,HEX:9,,,
+r,,,RegisterC509,Unbekannter Messwert,,,b509,540200c509,header,s,IGN:4,,,,value,s,EXP,,,
+r,,,Register7C08,Unbekannter Messwert,,,b509,5402007c08,header,s,IGN:4,,,,value,s,EXP,,,
+r,,,Register090B,Unbekannter Messwert,,,b509,540200090b,header,s,IGN:4,,,,value,s,UIN,,,
+r,,,Register280A,Unbekannter Messwert,,,b509,540200280a,header,s,IGN:4,,,,value,s,UIN,,,
+r,,,RegisterB90B,Unbekannter Zähler,,,b509,540200b90b,header,s,IGN:4,,,,value,s,ULG,,,
+r,,,RegisterBC0B,Unbekannter Zähler,,,b509,540200bc0b,header,s,IGN:4,,,,value,s,ULG,,,
+r,,,RegisterC90B,Unbekannter Zähler,,,b509,540200c90b,header,s,IGN:4,,,,value,s,ULG,,,
+r,,,RegisterFD0A,Vermutete Außentemperatur,,,b509,540200fd0a,header,s,IGN:4,,,,value,s,SIN,1000,°C,
+
