@@ -1,18 +1,18 @@
 type,circuit,level,name,comment,qq,zz,pbsb,id,*name,part,type,divisor/values,unit,comment
 *r,hmux0
 r,,,Currenterror,Aktuelle Fehler,,,b503,0001,error,,UIN,,,Fehlernummer,error_1,,UIN,,,Fehlernummer,error_2,,UIN,,,Fehlernummer,error_3,,UIN,,,Fehlernummer,error_4,,UIN,,,Fehlernummer
-r2,,,Status01,Temperaturstatus,,,b511,01,flowtemp,,D1C,,°C,Vorlauftemperatur,returntemp,,D1C,,°C,Rücklauftemperatur,outsidetemp,,D2B,,°C,Außentemperatur,temp_3,,D1C,,°C,Unbekannt,temp_4,,D1C,,°C,Unbekannt,pumpstate,,UCH,0=off;1=on;2=overrun;4=hwc,,Pumpenstatus
-r3,,,OperatingStatus,Betriebsstatus,,,b511,00,byte1,s,UCH,,,,byte2,s,UCH,,,,byte3,s,UCH,,,,modulation1,s,UCH,,,,byte5,s,UCH,,,,byte6,s,UCH,,,,byte7,s,UCH,,,,byte8,s,UCH,,,,modulation2,s,UCH,,,
+r2,,,Status01,Temperaturstatus,,,b511,01,flowtemp,,D1C,,°C,Vorlauftemperatur,returntemp,,D1C,,°C,Rücklauftemperatur,outsidetemp,,D2B,,°C,Außentemperatur,temp_3,,D1C,,°C,Unbekannt,temp_4,,D1C,,°C,Unbekannt,pumpstate,,UCH,0=off;1=on;2=overrun;4=hwc,,Status vorläufig
+r1,,,OperatingStatus,Betriebsstatus,,,b511,00,byte1,s,UCH,,,,byte2,s,UCH,,,,byte3,s,UCH,,,,loadraw,s,UCH,,,,mode,s,UCH,1=startup;4=heating;24=dhw;31=standby;110=defrost,,Betriebsart vorläufig,state,s,UCH,0=standby;8=transition;9=running,,Betriebszustand vorläufig,byte7,s,UCH,,,,flags,s,UCH,,,,loadraw2,s,UCH,,,
 r1,,,ElectricalPower,Elektrische Leistung vorläufig,,,b509,5402005b0d,header,s,IGN:4,,,,value,s,EXP,,W,
-r1,,,ThermalPower,Thermische Leistung vorläufig,,,b509,5402005e0d,header,s,IGN:4,,,,value,s,EXP,,W,
-r2,,,ReturnTemperaturePrecise,Rücklauftemperatur vorläufig,,,b509,540200b608,header,s,IGN:4,,,,value,s,EXP,,°C,
+r1,,,ThermalPower,Thermischer Leistungswert vorläufig,,,b509,5402005e0d,header,s,IGN:4,,,,value,s,EXP,,W,Nicht als Heizleistung beim Abtauen verwenden
+r2,,,InternalTemperature,Interne Temperatur Messstelle unbekannt,,,b509,540200b608,header,s,IGN:4,,,,value,s,EXP,,°C,
 r2,,,FlowTemperatureDesired,Vorlaufsolltemperatur vorläufig,,,b509,5402004a0d,header,s,IGN:4,,,,value,s,EXP,,°C,
-r2,,,VolumeFlow,Volumenstrom vorläufig,,,b509,540200470a,header,s,IGN:4,,,,value,s,EXP,,l/h,
-r3,,,CompressorFrequency,Verdichterfrequenz vorläufig,,,b509,5402000d0a,header,s,IGN:4,,,,value,s,EXP,,,
+r2,,,VolumeFlow,Volumenstrom Skalierung vorläufig,,,b509,540200470a,header,s,IGN:4,,,,value,s,EXP,,l/h,
+r1,,,CompressorFrequency,Verdichterfrequenz vorläufig,,,b509,5402000d0a,header,s,IGN:4,,,,value,s,EXP,,Hz,
 r9,,,CompressorOperatingHours,Verdichterbetriebsstunden,,,b509,540200c20b,header,s,IGN:4,,,,value,s,ULG,,h,
 r9,,,CompressorStarts,Verdichterstarts vorläufig,,,b509,540200c30b,header,s,IGN:4,,,,value,s,ULG,,,
-r5,,,Counter1801,Unbekannte Betriebszähler,,,b511,1801,status,s,UCH,,,,counter1,s,ULG,,,,counter2,s,ULG,,,
-r5,,,Counter1802,Unbekannte Betriebszähler,,,b511,1802,status,s,UCH,,,,counter1,s,ULG,,,,counter2,s,ULG,,,
+r5,,,Counter1801,Vermutete Heizbetriebszähler,,,b511,1801,status,s,UCH,,,,counter1,s,ULG,,min,Betriebsminuten vorläufig,counter2,s,ULG,,,Starts vorläufig
+r5,,,Counter1802,Vermutete Warmwasserbetriebszähler,,,b511,1802,status,s,UCH,,,,counter1,s,ULG,,min,Betriebsminuten vorläufig,counter2,s,ULG,,,Starts vorläufig
 r,,,RegisterC40B,Unbekannter Zähler,,,b509,540200c40b,header,s,IGN:4,,,,value,s,ULG,,,
 r,,,RegisterC50B,Unbekannter Zähler,,,b509,540200c50b,header,s,IGN:4,,,,value,s,ULG,,,
 r,,,RegisterD70B,Unbekannter Zähler,,,b509,540200d70b,header,s,IGN:4,,,,value,s,ULG,,,
